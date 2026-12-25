@@ -1,0 +1,23 @@
+{
+  "name": "nell",
+  "displayName": "Nell: quotes nobody answered",
+  "version": "1.0.0",
+  "description": "You sent the quote. Nothing came back. Nell looks through your Gmail for every quote and estimate nobody answered, tells you how much money is still out there and who it is, and writes the next letter the way you write. It goes into your Drafts. You press send, never Nell.",
+  "author": {
+    "name": "Rulestamp",
+    "url": "https://getreadystack.com"
+  },
+  "homepage": "https://getreadystack.com/nell/",
+  "license": "MIT",
+  "keywords": [
+    "quotes",
+    "estimates",
+    "follow-up",
+    "contractors",
+    "painters",
+    "cleaners",
+    "small-business",
+    "gmail"
+  ],
+  "repository": "https://github.com/jmshinhwa/nell"
+}
