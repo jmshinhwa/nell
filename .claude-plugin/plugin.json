@@ -8,6 +8,7 @@
     "url": "https://getreadystack.com"
   },
   "homepage": "https://getreadystack.com/nell/",
+  "privacyPolicyUrl": "https://getreadystack.com/privacy",
   "license": "MIT",
   "keywords": [
     "quotes",
