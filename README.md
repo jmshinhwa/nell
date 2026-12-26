@@ -10,7 +10,7 @@ your Drafts. You read it, you press send.
 
 ## How to get her
 - **Claude on the web or desktop:** take the file from https://getreadystack.com/nell/, then Customize, Plugins, Add, Upload plugin.
-- **Claude Code:** `/plugin install nell --marketplace jmshinhwa/nell`
+- **Claude Code:** `/plugin install nell-quotes --marketplace jmshinhwa/nell`
 
 ## Say this to her
 - **"See what's still out there."** The list: who went quiet, the job, the price, how many days. And who is waiting for *you*.

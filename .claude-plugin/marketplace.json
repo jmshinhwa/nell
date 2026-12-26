@@ -1,5 +1,5 @@
 {
-  "name": "nell",
+  "name": "nell-quotes",
   "owner": {
     "name": "Rulestamp",
     "email": "support@getreadystack.com"
@@ -7,7 +7,7 @@
   "description": "Nell: quotes nobody answered",
   "plugins": [
     {
-      "name": "nell",
+      "name": "nell-quotes",
       "source": "./",
       "description": "You sent the quote. Nothing came back. Nell looks through your Gmail for every quote and estimate nobody answered, tells you how much money is still out there and who it is, and writes the next letter the way you write. It goes into your Drafts. You press send, never Nell."
     }
